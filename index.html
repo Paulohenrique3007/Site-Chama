@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHAMA&FRAGRÂNCIA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header id="inicio">
+        <img src="./img/sub2.png" alt="Logo da loja" class="logo">
+        <h1>CHAMA&FRAGRÂNCIA</h1>
+
+<p>
+  Bem-vindo à nossa loja!
+  Transformamos momentos especiais em experiências inesquecíveis
+  através de aromas que acolhem, encantam e tornam cada ambiente único.
+</p>
+
+<p>
+  Cada produto é preparado com carinho e atenção aos detalhes,
+  levando mais aconchego e personalidade ao seu espaço.
+</p>
+        <button id="abrirCarrinho">Carrinho (<span id="contadorCarrinho">0</span>)</button>
+    </header>
+    <nav class="menu-principal">
+        <a href="#inicio">Início</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#fragrancias">Fragrâncias</a>
+        <a href="#nossa-historia">Nossa Historia</a>
+        <a href="#contato">Contato</a>
+    </nav>
+    <div class="carrossel-banners">
+    <section class="banner-destaque slide ativo">
+        <a href="#produtos" onclick="filtrarProdutos('personalizados')">
+    <img src="img/bannner.png" alt="Coleção de produtos Chama & Fragrância">
+        </a>
+</section>
+<!-- BANNER DE PERSONALIZADOS -->
+<section class="banner-personalizados slide">
+    <a href="#produtos" onclick="filtrarProdutos('vela')">
+        <img src="img/bannner2.png"
+             alt="Conheça nossa coleção de personalizados">
+    </a>
+</section>
+<div class="indicadores-banners">
+    <button class="ponto ativo" onclick="mostrarBanner(0)"></button>
+    <button class="ponto" onclick="mostrarBanner(1)"></button>
+</div>
+</div>
+
+<!-- APRESENTAÇÃO DA COLEÇÃO DE NATAL -->
+<section class="apresentacao-natal">
+  <span class="selo-natal">COLEÇÃO ESPECIAL DE NATAL</span>
+
+  <h2>Um Natal cheio de aromas e encantos</h2>
+
+  <p>
+    Surpreenda-se com nossa coleção especial de Natal,
+    cuidadosamente escolhida para trazer o espírito festivo
+    e aromas encantadores para o seu lar.
+  </p>
+</section>
+
+    <div id="listaNatal"></div>
+  </div>
+
+</section>
+        <section  id="nossa-historia" class="nossa-historia">
+            <div class="historia-imagem">
+                <img src="img/foto.minha.jpeg" alt="Fundadora da Chama&Fragrância">
+            </div>
+
+            <div class="historia-texto">
+
+                <h2>A História por trás da CHAMA&FRAGRÂNCIA</h2>
+
+                <p>
+                    A CHAMA&FRAGRÂNCIA nasceu de uma paixão antiga
+                    por velas aromáticas, mas sua história vai muito
+                    além dos aromas.
+                </p>
+
+                <p>
+                    Em um dos momentos mais desafiadores da minha vida,
+                    precisei deixar minha antiga profissão para cuidar
+                    da minha filha. Foi então que decidi transformar
+                    uma paixão em um novo caminho.
+                </p>
+
+                <p>
+                    A CHAMA&FRAGRÂNCIA se tornou uma oportunidade de
+                    recomeçar, reconstruir minha vida financeira e
+                    encontrar forças para seguir em frente.
+                </p>
+
+                <p>
+                    Hoje, cada produto carrega um pouco dessa história:
+                    carinho, dedicação e a vontade de levar aconchego
+                    e boas sensações para outros lares.
+                </p>
+                <p>Porque acreditamos que, mesmo nos momentos mais difíceis, uma nova chama pode se acender.
+ É uma alegria ter você aqui!</p>
+            </div>
+        </section>
+        <div class="divisor-elegante">
+            <span></span>
+    <div class="icone-vela">
+    <span class="chama"></span>
+    <span class="corpo-vela"></span>
+</div>
+<span></span>
+</div>
+        <div class="produtos" id="produtos"></div>
+        <div class="categorias">
+            <button onclick="filtrarProdutos('todos')">Todos</button>
+            <button onclick="filtrarProdutos('difusor')">Difusores</button>
+            <button onclick="filtrarProdutos('vela')">Velas</button>
+            <button onclick="filtrarProdutos('home spray')">Home Sprays</button>
+            <button onclick="filtrarProdutos('personalizados')">Personalizados</button>
+        </div>
+        <div id="listaprodutos"></div>
+       <section class="cuidados-velas" id="cuidados">
+
+    <div class="cuidados-titulo">
+        <span>5</span>
+        <h2>Passos para manter sua vela perfeita até o fim!</h2>
+        <img src="img/vela55.png" alt="Cuidados com velas" class="cuidados-imagem">
+    </div>
+    <div class="cuidados-conteudo">
+    <div class="cuidados-lista">
+
+        <div class="cuidado-item">
+            <span>1</span>
+            <p>Antes de acender, apare o pavio para aproximadamente 5 mm.</p>
+        </div>
+
+        <div class="cuidado-item">
+            <span>2</span>
+            <p>Na primeira utilização, deixe a cera derreter até as bordas do recipiente.</p>
+        </div>
+
+        <div class="cuidado-item">
+            <span>3</span>
+            <p>Ao apagar, não assopre. Utilize um abafador próprio para velas.</p>
+        </div>
+
+        <div class="cuidado-item">
+            <span>4</span>
+            <p>Não deixe a vela acesa por mais de 4 horas seguidas.</p>
+        </div>
+
+        <div class="cuidado-item">
+            <span>5</span>
+            <p>Antes de acender novamente, centralize e apare o pavio quando necessário.</p>
+        </div>
+
+    </div>
+</div>
+
+</section>
+        <section class="secao-fragrancias" id="fragrancias">
+
+            <h2>Nossas Fragrâncias</h2>
+
+            <p class="texto-fragrancias">
+                Descubra aromas especiais para transformar
+                cada ambiente em uma experiência única.
+            </p>
+
+            <div class="lista-fragrancias">
+            <div class="fragrancia"
+    onclick="mostrarFragrancia('Lavanda Refinada', 'Relaxante, elegante e acolhedora.')">
+    Lavanda Refinada
+</div>
+
+<div class="fragrancia"
+    onclick="mostrarFragrancia('Algodão', 'Suave, limpa e confortável.')">
+    Algodão
+</div>
+
+<div class="fragrancia"
+    onclick="mostrarFragrancia('Vanilla Sugar', 'Doce, cremosa e envolvente.')">
+    Vanilla Sugar
+</div>
+
+<div class="fragrancia"
+    onclick="mostrarFragrancia('Rosa e Algodão', 'Delicada, floral e aconchegante.')">
+    Rosa e Algodão
+</div>
+
+<div class="fragrancia"
+    onclick="mostrarFragrancia('Vanilla', 'Clássica, aconchegante e atemporal.')">
+    Vanilla
+</div>
+
+<div class="fragrancia"
+    onclick="mostrarFragrancia('Champagne Toast', 'Elegante, festiva e sofisticada.')">
+    Champagne Toast
+</div>
+
+<div class="fragrancia"
+    onclick="mostrarFragrancia('Âmbar Baunilha e Mandarim', 'Sofisticada, quente e equilibrada.')">
+    Âmbar Baunilha e Mandarim
+</div>
+
+<div class="fragrancia"
+    onclick="mostrarFragrancia('Pera Refrescante', 'Frutada, leve e vibrante.')">
+    Pera Refrescante
+</div>
+
+<div class="fragrancia"
+    onclick="mostrarFragrancia('Bamboo', 'Fresca, leve e revigorante.')">
+    Bamboo
+</div>
+
+<div class="fragrancia"
+    onclick="mostrarFragrancia('Manga Rosa', 'Tropical, doce e envolvente.')">
+    Manga Rosa
+</div>
+<div class="fragrancia"
+    onclick="mostrarFragrancia('Capim-limão', 'Um aroma cítrico, fresco e revigorante.')">
+    Capim-limão
+</div>
+
+<div class="fragrancia"
+    onclick="mostrarFragrancia('Gengibre', 'Um aroma marcante, quente e estimulante.')">
+    Gengibre
+</div>
+
+<div class="fragrancia especial-natal"
+    onclick="mostrarFragrancia('Canela', 'Um aroma quente, marcante e cheio de memórias.')">
+    🎄 Canela — Especial de Natal
+</div>
+
+<div class="fragrancia especial-natal"
+    onclick="mostrarFragrancia('Panetone', 'Um aroma doce e acolhedor, com clima natalino.')">
+    🎄 Panetone — Especial de Natal
+</div>
+
+            </div>
+
+        </section>
+
+        <div id="janelaFragrancia" class="janela-fragrancia">
+
+            <div class="conteudo-fragrancia">
+
+                <button class="fechar-fragrancia" onclick="fecharFragrancia()">
+                    &times;
+                </button>
+
+                <span class="detalhe-dourado">NOSSA COLEÇÃO</span>
+
+                <h2 id="tituloFragrancia"></h2>
+
+                <p id="descricaoFragrancia"></p>
+
+                <p class="mensagem-fragrancia">
+                    Disponível em nossos produtos aromáticos.
+                </p>
+
+            </div>
+        </div>
+        <div id="janelaPersonalizacao" class="janela-fragrancia">
+
+            <div class="conteudo-fragrancia">
+
+                <button class="fechar-fragrancia" onclick="fecharPersonalizacao()">
+                    &times;
+                </button>
+
+                <span class="detalhe-dourado">PERSONALIZE SEU PEDIDO</span>
+
+                <h2 id="nomeProdutoPersonalizar"></h2>
+
+                <p>Escolha sua fragrância favorita:</p>
+
+                <select id="fragranciaEscolhida">
+                    <option value="">Selecione uma fragrância</option>
+                    <option>Chá Branco Refrescante</option>
+                    <option>Lavanda Refinada</option>
+                    <option>Mamãe & Bebê</option>
+                    <option>Vanilla Sugar</option>
+                    <option>Vanilla</option>
+                    <option>Pera Refrescante</option>
+                    <option>Champagne Toast</option>
+                    <option>Bamboo</option>
+                    <option>Algodão</option>
+                    <option>Rosa & Algodão</option>
+                    <option>Citronela</option>
+                    <option>Café & Avelã</option>
+                </select>
+
+                <button onclick="enviarPersonalizacao()">
+                    Enviar pedido pelo WhatsApp
+                </button>
+
+            </div>
+        </div>
+
+        <div id="carrinho">
+            <button id="fecharCarrinho">x</button>
+            <button id="minimizarCarrinho" type="button">-</button>
+            <h2>Carrinho de Compras</h2>
+            <div id="itensCarrinho"></div>
+            <p id="totalCarrinho">Total: R$ 0,00</p>
+            <button id="finalizarCompra">Finalizar Compra</button>
+        </div>
+        <button id="abrirCarrinho" type="button">
+    🛒 <span id="quantidadeCarrinho">0</span>
+</button>
+<section class="instagram-section">
+    <div class="instagram-titulo">
+    <span class="linha-instagram"></span>
+    <span class="icone-instagram">
+    <svg viewBox="0 0 24 24" aria-label="Instagram">
+        <rect x="3" y="3" width="18" height="18" rx="5"
+              fill="none" stroke="currentColor" stroke-width="2"/>
+        <circle cx="12" cy="12" r="4"
+                fill="none" stroke="currentColor" stroke-width="2"/>
+        <circle cx="17.5" cy="6.5" r="1.2"
+                fill="currentColor"/>
+    </svg>
+</span>
+    <span class="linha-instagram"></span>
+</div>
+
+<h2>Siga nossa essência</h2>
+    <p>Acompanhe nossas novidades e lançamentos</p>
+    
+<a href="https://www.instagram.com/chamae.fragrancia/"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="instagram-perfil">
+
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+        <rect x="3" y="3" width="18" height="18" rx="5"
+              fill="none" stroke="currentColor" stroke-width="2"/>
+        <circle cx="12" cy="12" r="4"
+                fill="none" stroke="currentColor" stroke-width="2"/>
+        <circle cx="17.5" cy="6.5" r="1.2"
+                fill="currentColor"/>
+    </svg>
+
+    <span>@chamae.fragrancia</span>
+
+    <svg class="instagram-externo" viewBox="0 0 24 24">
+        <path d="M14 4h6v6M20 4 10 14"
+              fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round"/>
+        <path d="M18 13v6H4V5h6"
+              fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round"/>
+    </svg>
+</a>
+
+<script defer src="https://feedsnap.app/widget/feed.js"></script>
+<feedsnap-feed feed-id="05TaPfuq"></feedsnap-feed>
+</section>
+    <footer id="contato" class="rodape-profissional">
+
+    <div class="rodape-conteudo">
+
+        <div class="rodape-marca">
+            <h2>CHAMA&FRAGRÂNCIA</h2>
+            <img src="./img/Logotipo.png"
+                 alt="Logo Chama & Fragrância">
+            <p>Velas aromáticas para transformar seu ambiente.</p>
+        </div>
+
+        <div class="rodape-contato">
+            <h3>Entre em contato</h3>
+            <p>Estamos à disposição para atender você.</p>
+
+            <div class="redes">
+                <a href="https://www.instagram.com/chamae.fragrancia?igsh=MTJH..." target="_blank">
+                    Instagram
+                </a>
+
+                <a href="https://wa.me/5511986930565" target="_blank">
+                    WhatsApp
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        <p>© 2026 CHAMA&FRAGRÂNCIA. Todos os direitos reservados.</p>
+    </div>
+
+</footer>
+
+        <script src="./arquivo.js"></script>
+        <div id="janelaDetalhes" class="janela-detalhes">
+            <div class="conteudo-detalhes">
+                <button type="button" class="fechar-detalhes" onclick="fecharDetalhes()">
+                    &times;
+                </button>
+                <img id="imagemDetalhes" src="" alt="">
+                <h2 id="nomeDetalhes"></h2>
+                <p id="descricaoDetalhes"></p>
+                <p id="precoDetalhes"></p>
+                <button id="comprarDetalhes">Comprar agora</button>
+            </div>
+
+    </body>
+
+</html>
