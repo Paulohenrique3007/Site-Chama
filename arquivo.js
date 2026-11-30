@@ -39,7 +39,7 @@ let produtos = [
         id: 5,
         nome: "Cartão Natal",
         preco: 16.00,
-        imagem: "img/latinha natal.jpeg ",
+        imagem: "img/latinha natal.jpeg",
         imagens:["img/latinha natal.jpeg","img/cardp.jpeg","img/cardper.jpeg","img/cardper2.jpeg"],
         categoria: "natal",
         destaque: "Especial de Natal"
@@ -48,7 +48,7 @@ let produtos = [
         id: 6,
         nome: "Vela Rosa",
         preco: 39.90,
-        imagem: "img/vela rosa.jpeg",
+        imagem: "img/Vela rosa.jpeg",
         imagens:["img/velarosa6.jpeg","img/velarosa.jpeg","img/velarosa2.jpeg","img/velarosa3.jpeg"],
         descricao:"Uma lembrança que une beleza, delicadeza e significado. Vela artesanal em recipiente decorativo, com uma linda flor esculpida em cera e personalização com nomes, datas ou frases especiais. Uma peça encantadora para celebrar o amor e eternizar momentos únicos.",
         categoria: "personalizados"
@@ -57,7 +57,7 @@ let produtos = [
         id: 7,
         nome: "Buquê Margaridas",
         preco: 14.00,
-        imagem: "img/buque margaridas.jpeg",
+        imagem: "img/Buque margaridas.jpeg",
         imagens:["img/buque.jpeg","img/buque1.jpeg"],
         descricao:"Flores que não murcham e memórias que permanecem. Nosso buquê é composto por delicadas velas artesanais em formato de flores, cuidadosamente produzidas e embaladas para transformar um simples presente em um gesto cheio de carinho. Um buquê diferente, delicado e feito para surpreender.",
         categoria: "personalizados"
@@ -66,7 +66,7 @@ let produtos = [
         id: 8,
         nome: "Vela Patê",
         preco: 29.90,
-        imagem: "img/vela pate.jpeg",
+        imagem: "img/Vela pate.jpeg",
         categoria: "personalizados"
     },
     {
