@@ -12,7 +12,7 @@ let produtos = [
     {
         id: 2,
         nome: "Vela aromática",
-        preco: 59.90,
+        preco: 56.90,
         imagem: "img/briaclara.jpg",
         imagens:["img/brisa.jpeg","img/brisa1.jpeg","img/brisa2.jpeg"],
         descricao:"Vela Brisa Clara 🤍 A Vela Brisa Clara é perfeita para criar uma atmosfera aconchegante e especial. Com um toque de delicadeza e sofisticação, perfuma o ambiente e transforma pequenos momentos em experiências de bem-estar. ✨ Um carinho em forma de aroma!",
@@ -72,7 +72,7 @@ let produtos = [
     {
         id: 9,
         nome: "Mini Aromatizador",
-        preco: 14.90,
+        preco: 19.90,
         imagem: "img/mini aromatizador.jpeg",
         categoria: "natal",
         destaque: "Especial de Natal"

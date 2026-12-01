@@ -206,6 +206,7 @@ h2 {
 
 #carrinho.aberto {
     display: block;
+    margin-right: 20px;
 }
 
 #abrirCarrinho {
@@ -613,6 +614,19 @@ header p {
 
     }
 
+    .descricao-natal {
+        margin: 40px 200px 40px 200px;
+        color: #ffffff;
+    }
+
+    @media (max-width: 768px) {
+    .descricao-natal {
+        margin: 30px 20px;
+        font-size: 14px;
+        line-height: 1.6;
+        text-align: center;
+    }
+}
     .colecao-natal {
         background: #f7f2e9;
         padding: 50px 30px;
@@ -935,13 +949,19 @@ header p {
     position: absolute;
     top: 12px;
     right: 15px;
+    width: 32px;
+    height: 32px;
+    padding: 0;
     background: #173b32;
     color: #d8b76e;
     border: none;
     border-radius: 50%;
-    width: 35px;
-    height: 35px;
-    font-size: 24px;
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
     cursor: pointer;
 }
 
@@ -1248,8 +1268,8 @@ header p {
 /* Botão de minimizar */
 #minimizarCarrinho {
     position: absolute;
-    top: 10px;
-    right: 70px;
+    top: 3px;
+    right: 50px;
     background: transparent;
     color: #333;
     border: none;
@@ -1282,6 +1302,13 @@ header p {
 .divisor-elegante div {
     color: #c5a15b;
     font-size: 24px;
+}
+
+@media (max-width: 768px) {
+    .divisor-elegante {
+        gap: 10px;
+        padding: 12px 15px;
+    }
 }
 
 /* Vela decorativa no divisor */
@@ -1584,4 +1611,52 @@ header p {
         width: 24px;
         height: 24px;
     }
+}
+
+
+/* BOTÕES DA PERSONALIZAÇÃO */
+
+#fragranciaEscolhida {
+    width: 100%;
+    max-width: 350px;
+    padding: 14px 16px;
+    margin: 15px auto;
+    background: #fff;
+    color: #173b32;
+    border: 1px solid #c5a15b;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.conteudo-fragrancia button {
+    width: 100%;
+    max-width: 350px;
+    padding: 15px;
+    margin-top: 12px;
+    background: #173b32;
+    color: #d8b76e;
+    border: 1px solid #c5a15b;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.conteudo-fragrancia button:hover {
+    background: #173b32;
+    transform: translateY(-2px);
+}
+
+.conteudo-fragrancia .fechar-fragrancia {
+    width: 32px !important;
+    min-width: 32px !important;
+    max-width: 32px !important;
+    height: 32px !important;
+    padding: 0 !important;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
