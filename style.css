@@ -101,15 +101,14 @@ h2 {
 @media (max-width: 550px) {
     #listaprodutos {
         grid-template-columns: 1fr;
-        padding: 20px 10px;
+        padding: 20px 20px;
         justify-items: center;
     }
 
 
     .produto {
         width: 100%;
-        margin-right: 20px;
-        margin-left: -10px;
+        margin: 0;
     }
     .produto img {
     width: 100%;
