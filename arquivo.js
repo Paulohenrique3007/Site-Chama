@@ -31,7 +31,8 @@ let produtos = [
         id: 4,
         nome: "Difusor de ambiente",
         preco: 59.90,
-        imagem: "img/images.jfif",
+        imagem: "img/difuso.jpeg",
+        descricao:"Difusor de Aromas 250ml, Perfume seu ambiente com elegância e delicadeza. Nosso difusor de aromas de 250ml proporciona uma fragrância agradável e aconchegante, deixando seu espaço mais acolhedor e especial. ✨",
         categoria: "difusor"
     },
 
@@ -67,6 +68,7 @@ let produtos = [
         nome: "Vela Patê",
         preco: 29.90,
         imagem: "img/Vela pate.jpeg",
+        descricao:"Vela Patê – 100g 🤍 Uma lembrança delicada e perfumada, perfeita para presentear em ocasiões especiais. Com acabamento artesanal e fragrância agradável, é ideal para perfumar pequenos ambientes e tornar qualquer momento ainda mais especial. Um mimo cheio de carinho para quem recebe!",
         categoria: "personalizados"
     },
     {
@@ -98,7 +100,7 @@ let produtos = [
     {
         id:12,
         nome:"Spray Card",
-        preco: 14.90,
+        preco: 19.90,
         imagem: "img/spraycard.jpeg",
         imagens:["img/mini aromatizador.jpeg","img/spraycard.jpeg"],
         descricao:"Spray Card – Aromatizador Pessoal ✨ Uma lembrança delicada e perfumada, perfeita para presentear em ocasiões especiais. Com embalagem elegante e fragrância agradável, é ideal para levar na bolsa e deixar seu dia a dia ainda mais especial. 🤍 Um mimo cheio de carinho para quem recebe!",
