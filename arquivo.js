@@ -136,7 +136,7 @@ let produtos = [
     {
         id:16,
         nome:"Kit Celebre",
-        preco: 69.90,
+        preco: 79.90,
         imagem:"img/kitcelebre.jpeg",
         imagens:["img/kitcelebre1.jpeg","img/kitcelebre2.jpeg","img/kitcelebre.jpeg"],
         descricao:"Um presente especial para celebrar a vida! Surpreenda alguém especial com um presente cheio de carinho e significado. O Kit Parabéns acompanha: * 🕯️ Vela aromática personalizada com a palavra “Parabéns”. * ✨ Aromatizador de ambiente com válvula dourada. * 🎁 Embalagem presenteável com alças douradas, tag e acabamento delicado. Um presente criativo, perfumado e cheio de afeto para tornar qualquer aniversário ainda mais especial.",
@@ -149,6 +149,14 @@ let produtos = [
         preco: 179.90,
         imagem: "img/kitnatal.jpeg",
         imagens:["img/kitnatal1.jpeg", "img/kitnatal2.jpeg","img/kitnatal.jpeg"],
+        categoria: "natal",
+        destaque: "Especial de Natal"
+    },
+    {
+        id: 18,
+        nome: "Vela Natal",
+        preco: 129.90,
+        imagem: "img/velanatal.jpeg",
         categoria: "natal",
         destaque: "Especial de Natal"
     }
