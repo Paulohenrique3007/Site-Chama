@@ -53,3 +53,14 @@ Projeto criado para colocar em prática conhecimentos de desenvolvimento Front-e
 ---
 
 ⭐ Se gostou do projeto, deixe uma estrela no repositório!
+
+## 📸 Imagens do projeto
+
+### Tela inicial
+![Tela inicial](prints/2026-12-04.png)
+
+### Produtos
+![Produtos](prints/2026-12-04%20(1).png)
+
+### Loja
+![Loja](prints/2026-12-04%20(2).png)
