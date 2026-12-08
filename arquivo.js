@@ -52,6 +52,7 @@ let produtos = [
         imagem: "img/Vela rosa.jpeg",
         imagens:["img/velarosa6.jpeg","img/velarosa.jpeg","img/velarosa2.jpeg","img/velarosa3.jpeg"],
         descricao:"Uma lembrança que une beleza, delicadeza e significado. Vela artesanal em recipiente decorativo, com uma linda flor esculpida em cera e personalização com nomes, datas ou frases especiais. Uma peça encantadora para celebrar o amor e eternizar momentos únicos.",
+        quantidadeMinima: 10,
         categoria: "personalizados"
     },
     {
@@ -61,6 +62,7 @@ let produtos = [
         imagem: "img/Buque margaridas.jpeg",
         imagens:["img/buque.jpeg","img/buque1.jpeg"],
         descricao:"Flores que não murcham e memórias que permanecem. Nosso buquê é composto por delicadas velas artesanais em formato de flores, cuidadosamente produzidas e embaladas para transformar um simples presente em um gesto cheio de carinho. Um buquê diferente, delicado e feito para surpreender.",
+        quantidadeMinima: 10,
         categoria: "personalizados"
     },
     {
@@ -86,6 +88,7 @@ let produtos = [
         imagem: "img/vela latinha.jpeg",
         imagens:["img/lata1.jpeg","img/lata2.jpeg","img/lata3.jpeg"],
         descricao:"Vela Latinha 20g 🕯️, Uma pequena lembrança cheia de charme e delicadeza! Nossa vela aromática de 20g é perfeita para presentear em aniversários, eventos e datas especiais. Um mimo perfumado que transforma pequenos momentos em boas lembranças. ✨",
+        quantidadeMinima: 10,
         categoria: "personalizados"
     },
     {
@@ -95,6 +98,7 @@ let produtos = [
         imagem: "img/geleinha.jpeg",
         imagens:["img/geleinha3.jpeg","img/geleinha.jpeg","img/geleia1.jpeg","img/geleia2.jpeg"],
         descricao:"Vela Geleinha – 30g Delicada e charmosa, nossa vela geleinha é perfeita para perfumar pequenos momentos e tornar qualquer ocasião ainda mais especial. Uma lembrancinha cheia de carinho, ideal para presentear e celebrar momentos inesquecíveis. ✨ Pequenos detalhes que encantam! Pedido mínimo de 10 unidades. Para quantidades menores, consulte-nos pelo Whatsapp",
+        quantidadeMinima: 10,
         categoria: "personalizados"
     },
     {
@@ -104,6 +108,7 @@ let produtos = [
         imagem: "img/spraycard.jpeg",
         imagens:["img/mini aromatizador.jpeg","img/spraycard.jpeg"],
         descricao:"Spray Card – Aromatizador Pessoal ✨ Uma lembrança delicada e perfumada, perfeita para presentear em ocasiões especiais. Com embalagem elegante e fragrância agradável, é ideal para levar na bolsa e deixar seu dia a dia ainda mais especial. 🤍 Um mimo cheio de carinho para quem recebe!",
+        quantidadeMinima: 10,
         categoria: "personalizados"
     },
     {
@@ -333,6 +338,12 @@ function mostrarProdutos(lista) {
         <h2>${produto.nome}</h2>
 
         <p>R$ ${produto.preco.toFixed(2).replace(".", ",")}</p>
+
+        ${produto.quantidadeMinima ? `
+    <p class="quantidade-minima">
+        Pedido mínimo: ${produto.quantidadeMinima} unidades
+    </p>
+` : ""}
 
         <button onclick="adicionarCarrinhoPorId(${produto.id})">
           Comprar

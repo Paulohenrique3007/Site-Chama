@@ -1676,3 +1676,15 @@ header p {
     align-items: center;
     justify-content: center;
 }
+
+.quantidade-minima {
+    color: #b18a45;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+    background: #f7f2e9;
+    border: 1px solid #c5a15b;
+    border-radius: 6px;
+    padding: 8px;
+    margin: 10px 0;
+}
