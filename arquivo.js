@@ -30,7 +30,7 @@ let produtos = [
     {
         id: 4,
         nome: "Difusor de ambiente",
-        preco: 59.90,
+        preco: 79.90,
         imagem: "img/difuso.jpeg",
         descricao:"Difusor de Aromas 250ml, Perfume seu ambiente com elegância e delicadeza. Nosso difusor de aromas de 250ml proporciona uma fragrância agradável e aconchegante, deixando seu espaço mais acolhedor e especial. ✨",
         categoria: "difusor"
